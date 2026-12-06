@@ -1,0 +1,4 @@
+git rm --cached kr/ch01/hello
+git add .
+git commit -m "Ignore compiled binaries"
+git push
